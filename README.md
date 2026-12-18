@@ -1,13 +1,3 @@
 # Закрывающий тег
 
-[Репозиторий проекта](https://github.com/trololo1111/zakrivayuschiy-teg-ad) · [Макет в Figma](https://www.figma.com/design/w2xSZuydbaTSe0GyNHBWeo/?node-id=0-1)
-
-Проект четвёртого спринта Яндекс Практикума. Восемь карточек о первых шагах в веб-разработке. У каждой свой CSS-фильтр и анимированное сердце. Кнопка «Сохранить на память» открывает диалог с дискетой.
-
-## Запуск
-
-Скачайте репозиторий и откройте index.html в браузере. Для запуска через локальный сервер выполните в папке проекта `python3 -m http.server 8000` и перейдите на [localhost](http://localhost:8000).
-
-## Технологии
-
-HTML, CSS Grid и Flexbox, вариативный шрифт Inter, SVG, CSS-анимации и JavaScript. Сборка и установка зависимостей не нужны.
+[Репозиторий проекта](https://github.com/trololo1111/zakrivayuschiy-teg-ad)
